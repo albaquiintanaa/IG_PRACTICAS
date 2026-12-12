@@ -7,7 +7,7 @@ Prácticas de la asignatura "_Informática Gráfica_"
 ![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
 ![GLSL](https://img.shields.io/badge/GLSL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
-![WebXR](https://img.shields.io/badge/WebXR-1B7F9E?style=for-the-badge&logo=webxr&logoColor=white)
+![WebXR](https://img.shields.io/badge/WebXR-1B7F9E?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNCA2aDE2YTMgMyAwIDAgMSAzIDN2NmEzIDMgMCAwIDEtMyAzaC00bC0yLjUtM2gtM0w4IDE4SDRhMyAzIDAgMCAxLTMtM1Y5YTMgMyAwIDAgMSAzLTN6bTMgMy41YTIgMiAwIDEgMCAwIDQgMiAyIDAgMCAwIDAtNHptMTAgMGEyIDIgMCAxIDAgMCA0IDIgMiAwIDAgMCAwLTR6Ii8%2BPC9zdmc%2B)
 
 </div>
 
