@@ -1,0 +1,242 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: linear-gradient(180deg, #e6f9ff 0%, #b8ecf0 100%);
+  font-family: sans-serif;
+  color: #1f6f8b;
+}
+
+#ARButton {
+  display: none !important;
+}
+
+#menu {
+  position: fixed;
+  inset: 0;
+  overflow-y: auto;
+  padding: 28px 20px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  background: linear-gradient(180deg, #e6f9ff 0%, #c9f1f4 55%, #9fe0ea 100%);
+}
+
+.menu-header {
+  text-align: center;
+}
+
+.menu-header h1 {
+  margin: 0;
+  font-size: 34px;
+  letter-spacing: 0.5px;
+  color: #1f6f8b;
+}
+
+.menu-header p {
+  margin: 6px 0 0;
+  color: #3a8fb0;
+}
+
+section {
+  width: 100%;
+  max-width: 420px;
+}
+
+section h2 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  color: #2f7fd8;
+}
+
+.carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.car-track {
+  flex: 1;
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  padding: 6px 12% 14px;
+  scrollbar-width: none;
+}
+
+.car-track::-webkit-scrollbar {
+  display: none;
+}
+
+.car-arrow {
+  position: absolute;
+  z-index: 1;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 4px 12px rgba(47, 127, 216, 0.25);
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+#car-prev {
+  left: -6px;
+}
+
+#car-next {
+  right: -6px;
+}
+
+.car-arrow svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: #2f7fd8;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.car-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.car-dots i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #b8e6ee;
+  transition: width 0.2s, background 0.2s;
+}
+
+.car-dots i.on {
+  width: 22px;
+  border-radius: 4px;
+  background: #40d0c8;
+}
+
+.shape-card {
+  flex: 0 0 100%;
+  scroll-snap-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 16px 12px 18px;
+  border: 3px solid #40d0c8;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #1f6f8b;
+  font: inherit;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(47, 127, 216, 0.15);
+  transition: transform 0.15s;
+}
+
+.shape-card:active {
+  transform: scale(0.97);
+}
+
+.shape-card svg {
+  width: 72px;
+  height: 72px;
+  fill: #dff6f8;
+  stroke: #2f9fc0;
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+
+.shape-name {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.shape-text {
+  font-size: 14px;
+  color: #3a8fb0;
+  text-align: center;
+}
+
+.level {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.level-1 {
+  background: #dcf7f3;
+  color: #1f9e94;
+}
+
+.level-2 {
+  background: #dcefff;
+  color: #2f7fd8;
+}
+
+.level-3 {
+  background: #e1e5ff;
+  color: #3a55c8;
+}
+
+.level-dots {
+  display: inline-flex;
+  gap: 3px;
+}
+
+.level-dots i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.25;
+}
+
+.level-dots i.on {
+  opacity: 1;
+}
+
+.how {
+  padding: 16px 18px;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.75);
+}
+
+.how ol,
+.how ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.5;
+  font-size: 14px;
+  color: #2a6f8c;
+}
+
+.status {
+  max-width: 420px;
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+  color: #2f7fd8;
+  min-height: 1em;
+}
+
+.how .sub {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  list-style: circle;
+}

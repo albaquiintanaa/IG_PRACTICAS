@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>Origami AR</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=no"
+    />
+    <link type="text/css" rel="stylesheet" href="styles.css" />
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r126/three.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <!-- Menú principal -->
+    <main id="menu">
+      <header class="menu-header">
+        <h1>Origami AR</h1>
+        <p>Dobla papel encima de tu mesa y dale vida</p>
+      </header>
+
+      <section class="shapes">
+        <h2>Elige una figura</h2>
+        <!-- Carrusel ordenado por dificultad -->
+        <div class="carousel">
+          <button class="car-arrow" id="car-prev" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 5 8 12 15 19" /></svg></button>
+          <div class="car-track" id="car-track">
+          <button class="shape-card" data-shape="plane">
+            <span class="level level-1">Fácil <span class="level-dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M6 30 L58 10 L40 54 L30 36 Z" />
+              <path d="M30 36 L58 10" />
+            </svg>
+            <span class="shape-name">Avión</span>
+            <span class="shape-text">Dóblalo y lánzalo contra las paredes</span>
+          </button>
+          <button class="shape-card" data-shape="boat">
+            <span class="level level-1">Fácil <span class="level-dots"><i class="on"></i><i class=""></i><i class=""></i></span></span>
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M8 34 H56 L46 48 H18 Z" />
+              <path d="M22 34 L32 14 L42 34" />
+            </svg>
+            <span class="shape-name">Barco</span>
+            <span class="shape-text">Dóblalo y ponlo a navegar</span>
+          </button>
+          <button class="shape-card" data-shape="butterfly">
+            <span class="level level-2">Media <span class="level-dots"><i class="on"></i><i class="on"></i><i class=""></i></span></span>
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M32 30 L8 12 L12 40 Z" />
+              <path d="M32 30 L56 12 L52 40 Z" />
+              <path d="M32 30 L18 52 L30 40 Z" />
+              <path d="M32 30 L46 52 L34 40 Z" />
+            </svg>
+            <span class="shape-name">Mariposa</span>
+            <span class="shape-text">Dóblala y hazla volar</span>
+          </button>
+          <button class="shape-card" data-shape="frog">
+            <span class="level level-3">Difícil <span class="level-dots"><i class="on"></i><i class="on"></i><i class="on"></i></span></span>
+            <svg viewBox="0 0 64 64" aria-hidden="true">
+              <path d="M32 14 L46 30 L40 44 L50 54 L36 48 L32 52 L28 48 L14 54 L24 44 L18 30 Z" />
+              <circle cx="26" cy="24" r="4" />
+              <circle cx="38" cy="24" r="4" />
+            </svg>
+            <span class="shape-name">Rana</span>
+            <span class="shape-text">Dóblala y hazla saltar</span>
+          </button>
+          </div>
+          <button class="car-arrow" id="car-next" aria-label="Siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 5 16 12 9 19" /></svg></button>
+        </div>
+        <div class="car-dots" id="car-dots"></div>
+      </section>
+
+      <!-- Instrucciones -->
+      <section class="how">
+        <h2>Cómo se juega</h2>
+        <ol>
+          <li>Apunta a una mesa y toca para dejar el papel.</li>
+          <li>Toca la zona que brilla para doblar.</li>
+          <li>
+            Juega con tu figura:
+            <ul class="sub">
+              <li><b>Avión:</b> lánzalo contra las paredes.</li>
+              <li><b>Barco:</b> ponlo a navegar.</li>
+              <li><b>Mariposa:</b> hazla volar.</li>
+              <li><b>Rana:</b> hazla saltar.</li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <section class="how">
+        <h2>Con mandos</h2>
+        <ul>
+          <li><b>Gatillo:</b> tocar.</li>
+          <li><b>Botón lateral:</b> coger el avión, la rana o la mariposa. Al soltarlo, salen.</li>
+          <li><b>Joystick:</b> mover el barco.</li>
+          <li><b>A / B / X / Y:</b> volver al menú.</li>
+        </ul>
+      </section>
+
+      <p id="menu-status" class="status"></p>
+    </main>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
