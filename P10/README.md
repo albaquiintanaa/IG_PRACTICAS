@@ -6,7 +6,7 @@ Una hoja de papel en blanco espera encima de tu mesa. Pliegue a pliegue, siguien
 
 Una aplicación de **realidad aumentada con WebXR** para doblar figuras de papel virtual sobre una mesa real y darles vida. Funciona en el **móvil** y en las gafas **Meta Quest 3 / 3S** con sus mandos.
 
-* **Enlace a CodeSandbox:** [Abrir en CodeSandbox](https://codesandbox.io/p/sandbox/github/albaquiintanaa/IG_PRACTICAS/tree/main/P10)
+* **Enlace a CodeSandbox:** [Abrir en CodeSandbox](https://codesandbox.io/p/sandbox/2n46md)
 * **Enlace directo a la aplicación:** [https://2n46md.csb.app/](https://2n46md.csb.app/)
 
 ---
